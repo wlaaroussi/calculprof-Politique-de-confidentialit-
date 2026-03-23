@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CalculaProf – Politique de confidentialité</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #2c3e50;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a73e8, #0d47a1);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .logo {
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* About card */
+    .about-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.07);
+      margin-bottom: 40px;
+    }
+    .about-card h2 {
+      font-size: 1.3rem;
+      color: #1a73e8;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .feature {
+      background: #f0f4ff;
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+    }
+    .feature .icon { font-size: 1.8rem; margin-bottom: 8px; }
+    .feature p { font-size: 0.9rem; color: #444; }
+
+    /* Policy sections */
+    .policy-section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.07);
+      margin-bottom: 20px;
+    }
+    .policy-section h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1a73e8;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e8f0fe;
+    }
+    .policy-section p,
+    .policy-section li {
+      font-size: 0.95rem;
+      color: #444;
+      margin-bottom: 8px;
+    }
+    .policy-section ul {
+      padding-left: 20px;
+    }
+    .policy-section li { margin-bottom: 6px; }
+
+    .badge {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .update-date {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+      margin-top: 40px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.85rem;
+      color: #aaa;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.5rem; }
+      .policy-section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">📐</div>
+  <h1>CalculaProf</h1>
+  <p>L'application de calcul de notes pour les enseignants</p>
+</header>
+
+<div class="container">
+
+  <!-- About -->
+  <div class="about-card">
+    <h2>📖 À propos</h2>
+    <p>
+      <strong>CalculaProf</strong> est une application mobile destinée aux enseignants
+      du <em>primaire</em>, <em>collège</em> et <em>lycée</em>. Elle permet de calculer
+      rapidement et facilement les notes des élèves en fonction des points obtenus,
+      avec des coefficients personnalisés, un historique des saisies et une exportation
+      des résultats.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="icon">🧮</div>
+        <p>Calcul automatique des notes sur 20</p>
+      </div>
+      <div class="feature">
+        <div class="icon">⚖️</div>
+        <p>Coefficients personnalisables par matière</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📋</div>
+        <p>Historique complet des saisies</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📤</div>
+        <p>Exportation des résultats (PDF / CSV)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy -->
+  <div class="policy-section">
+    <h2>1. Collecte des données</h2>
+    <p>
+      CalculaProf est conçue dans le respect de la vie privée des utilisateurs.
+      L'application <strong>ne collecte aucune donnée personnelle</strong> identifiable
+      sur les enseignants ou les élèves.
+    </p>
+    <ul>
+      <li>Toutes les données saisies (notes, coefficients, noms d'élèves) sont
+          stockées <strong>uniquement sur l'appareil</strong> de l'utilisateur.</li>
+      <li>Aucune donnée n'est transmise à des serveurs externes.</li>
+      <li>Aucun compte utilisateur n'est requis pour utiliser l'application.</li>
+    </ul>
+  </div>
+
+  <div class="policy-section">
+    <h2>2. Utilisation des données</h2>
+    <p>
+      Les données enregistrées par l'application servent exclusivement aux
+      fonctionnalités suivantes :
+    </p>
+    <ul>
+      <li>Calcul des notes des élèves en fonction des points obtenus et des coefficients définis.</li>
+      <li>Affichage de l'historique des saisies pour permettre la correction et le suivi.</li>
+      <li>Génération de fichiers exportables (PDF ou CSV) à des fins pédagogiques.</li>
+    </ul>
+    <p>Ces données <strong>ne sont pas partagées</strong> avec des tiers.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>3. Permissions de l'application</h2>
+    <p>CalculaProf peut demander les permissions suivantes :</p>
+    <ul>
+      <li><strong>Stockage :</strong> pour enregistrer l'historique et les fichiers exportés sur l'appareil.</li>
+      <li><strong>Partage de fichiers :</strong> pour exporter les résultats via les applications installées sur l'appareil (e-mail, messagerie, etc.).</li>
+    </ul>
+    <p>Aucune permission d'accès à la caméra, au microphone, à la localisation ou aux contacts n'est requise.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>4. Sécurité des données</h2>
+    <p>
+      Les données restant intégralement sur l'appareil de l'utilisateur, leur
+      sécurité dépend des mesures de protection propres à l'appareil (code PIN,
+      empreinte digitale, chiffrement du système d'exploitation, etc.).
+    </p>
+    <p>
+      Nous vous recommandons d'activer le verrouillage de votre appareil et de
+      réaliser des sauvegardes régulières.
+    </p>
+  </div>
+
+  <div class="policy-section">
+    <h2>5. Données des mineurs</h2>
+    <p>
+      L'application est destinée aux <strong>enseignants adultes</strong>. Si des
+      noms d'élèves mineurs sont saisis, ces données restent exclusivement sur
+      l'appareil de l'enseignant et ne sont jamais transmises à des tiers.
+      L'enseignant est responsable de la protection de ces informations
+      conformément à la réglementation applicable (RGPD, etc.).
+    </p>
+  </div>
+
+  <div class="policy-section">
+    <h2>6. Services tiers</h2>
+    <p>
+      CalculaProf n'intègre <strong>aucun SDK publicitaire</strong> et n'utilise
+      pas de services d'analyse comportementale tiers (tels que Google Analytics,
+      Firebase Analytics, etc.).
+    </p>
+  </div>
+
+  <div class="policy-section">
+    <h2>7. Modifications de la politique</h2>
+    <p>
+      Nous nous réservons le droit de mettre à jour cette politique de
+      confidentialité. Toute modification sera publiée sur cette page avec une
+      date de mise à jour révisée. Nous vous encourageons à consulter
+      régulièrement cette page.
+    </p>
+  </div>
+
+  <div class="policy-section">
+    <h2>8. Contact</h2>
+    <p>
+      Pour toute question relative à cette politique de confidentialité ou à
+      l'application CalculaProf, vous pouvez nous contacter à l'adresse suivante :
+    </p>
+    <p>
+      📧 <a href="mailto:contact@calculaprof.app" style="color:#1a73e8;">contact@calculaprof.app</a>
+    </p>
+  </div>
+
+  <p class="update-date">Dernière mise à jour : mars 2026</p>
+
+</div>
+
+<footer>
+  &copy; 2026 CalculaProf – Tous droits réservés
+</footer>
+
+</body>
+</html>
